@@ -6,6 +6,9 @@
 /DOMINIO-RUNBOOK.md
 /Alexis Jaramillo - HV Oficial.pdf
 
+# Video del pitch personal (no publicar; el que vaya a la web se transcodifica aparte)
+*.mov
+
 # === Vercel / temporales / artefactos de sesión ===
 .vercel/
 *.log
