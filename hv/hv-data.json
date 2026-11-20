@@ -1,11 +1,25 @@
 {
-  "titular_profesional": "Ingeniero Telemático (en proceso de grado) · IA generativa y agéntica · Automatización de procesos",
-  "perfil": "Ingeniero telemático (telecomunicaciones e informática): conecto tecnologías de distinta naturaleza en sistemas que funcionan de extremo a extremo y resuelven un problema de negocio. Mi foco actual es la IA generativa y agéntica y la automatización de procesos: construyo asistentes con RAG, agentes y flujos con n8n, tratados con la misma disciplina de ingeniería que cualquier otro componente (evaluación reproducible, observabilidad y decisiones documentadas). Lo he comprobado dirigiendo el desarrollo técnico de una plataforma legal-tech en producción (asistente «Moni» con RAG sobre PostgreSQL + pgvector, 7 microservicios, GCP) y construyendo harness/orus, mi banco offline reproducible para agentes. Curso la Maestría en IA Aplicada (Icesi); mi grado de Ingeniería Telemática está en trámite.",
+  "titular_profesional": "Ingeniero Telemático (en proceso de grado) · Desarrollo de software · Datos y automatización de procesos",
+  "perfil": "Ingeniero telemático (telecomunicaciones e informática): conecto tecnologías de distinta naturaleza en sistemas que funcionan de extremo a extremo y resuelven un problema de negocio. En la Universidad Icesi diseñé, desarrollé y entregué a SYRI la aplicación con la que el Área de Ecosistema de Acompañamiento gestiona la introspección vocacional (Power Apps, SharePoint, Power Automate y Python). Antes dirigí el desarrollo técnico de una plataforma legal-tech en producción, con backend en Java 21 / Spring Boot, PostgreSQL y GCP. Curso la Maestría en IA Aplicada (Icesi) y mi grado de Ingeniería Telemática es en febrero de 2027.",
   "experiencia": [
+    {
+      "rol": "Practicante profesional",
+      "organizacion": "Universidad Icesi",
+      "contexto": "Decanatura de Innovación Educativa y Fortalecimiento del PEI · Área de Ecosistema de Acompañamiento.",
+      "fechas": "Ago 2026 – Ene 2027 (en curso)",
+      "bullets": [
+        "Diseñé y desarrollé «Introspección Vocacional», una aplicación en Power Apps (21 pantallas, 6 roles) que centraliza agendamiento, asistencia, valoraciones, alertas y consejería, a partir de los requerimientos de la Oficina.",
+        "Modelé los datos en listas de SharePoint y automaticé la operación con 12 flujos de Power Automate: carga de los extractos de Banner, avisos de alertas y remisiones, correos a estudiantes y bases de seguimiento en Excel.",
+        "Programé en Python (pandas, pandera) la preparación y validación de los datos que alimentan la app, con 1.487 pruebas automatizadas (pytest), linter y tipado (ruff, mypy) y un cálculo independiente que verifica sus métricas.",
+        "Entregué la solución a SYRI con su documentación general y técnica (operación, mantenimiento y reconstrucción), el comprobador de Power Apps sin alertas y acceso por rol conforme a la Ley 1581 de 2012.",
+        "En SARE, el sistema de automatización y reportes del área (FastAPI y ETL en Python), porté el pipeline de Introspección y monté su integración continua (GitHub Actions); entró a la rama principal por pull request tras revisión de código.",
+        "Automaticé el corte de notas parciales para la Decanatura (avance de la evaluación por facultad), con un Excel que respalda cada cifra y las presentaciones para cada facultad. Organicé el plan del equipo en Jira (Scrum)."
+      ]
+    },
     {
       "rol": "Líder Tecnológico y Desarrollador Principal",
       "organizacion": "Carrillo Abogados (cliente)",
-      "contexto": "Plataforma legal-tech para la firma (sitio público, portal autenticado y API). Administrador de la organización en GitHub y principal autor del código.",
+      "contexto": "Plataforma legal-tech para la firma. Administrador de la organización en GitHub y principal autor del código.",
       "fechas": "Nov 2025 – May 2026",
       "bullets": [
         "Implementé el asistente de IA «Moni»: un RAG con Google Gemini 2.5 Flash que busca en PostgreSQL con pgvector (HNSW, similitud coseno), dentro del flujo de captación y enrutamiento de leads.",
@@ -19,20 +33,11 @@
   "proyectos": [
     {
       "nombre": "harness + orus — infraestructura para agentes de IA",
-      "contexto": "Proyecto personal y Proyecto I de la Maestría en IA Aplicada (sustentado en junio de 2026). Python 3.12, LiteLLM, Pydantic v2, Langfuse, MLflow · 546 pruebas, cobertura > 95 %.",
+      "contexto": "Proyecto personal y Proyecto I de la Maestría (sustentado en jun 2026) · Python 3.12 · 546 pruebas, cobertura > 95 %.",
       "fechas": "2026 – presente",
       "bullets": [
         "harness: kit de primitivas para construir agentes, con Clean Architecture en 4 capas (dependencias verificadas por AST), patrón de tres agentes (orquestador → generador → evaluador) y failover entre 7 proveedores de LLM, uno distinto por rol.",
-        "orus: agente asistente de desarrollo sobre el harness, con loop ReAct propio (sin LangChain ni LangGraph, por decisión de arquitectura) y memoria persistente entre sesiones (recall exacto y semántico con BGE-m3); 7 herramientas y confirmación humana antes de escribir.",
-        "La evaluación corre offline y es reproducible: re-evaluar el mismo dataset da resultados idénticos. Sigue CRISP-ML(Q) sobre un dataset propio de revisión de código en Python (51 archivos), con observabilidad en Langfuse v3 autoalojado y MLflow."
-      ]
-    },
-    {
-      "nombre": "claude-code-ops — automatización con LLMs",
-      "contexto": "Ecosistema personal de herramientas para agentes de IA sobre Claude Code.",
-      "fechas": "2026 – presente",
-      "bullets": [
-        "3 hooks en Python (15 pruebas), integración de 5 servidores MCP y un sistema de memoria que clasifica la vigencia de cada nota para mantener el contexto útil entre sesiones."
+        "orus: agente de desarrollo sobre el harness, con loop ReAct propio (sin LangChain) y memoria entre sesiones; su evaluación es offline y reproducible (CRISP-ML(Q), Langfuse v3 y MLflow): el mismo dataset da resultados idénticos."
       ]
     }
   ],
@@ -41,25 +46,24 @@
       "programa": "Maestría en Inteligencia Artificial Aplicada",
       "institucion": "Universidad Icesi",
       "fechas": "Ago 2025 – presente (en curso)",
-      "detalle": "Aprendizaje automático (regresión, clasificación, series de tiempo), análisis y extracción de datos (SQL, ETL/ELT) y CRISP-ML(Q). Proyecto I (harness/orus) sustentado en junio de 2026."
+      "detalle": "Aprendizaje automático (regresión, clasificación, series de tiempo), análisis y extracción de datos (SQL, ETL/ELT)."
     },
     {
       "programa": "Ingeniería Telemática",
       "institucion": "Universidad Icesi",
-      "fechas": "2022 – 2026 (grado en trámite)",
+      "fechas": "2022 – 2026 (grado: feb 2027)",
       "detalle": "Promedio 4.3/5.0 · Listado de Honor de 3er a 5to Semestre."
     }
   ],
   "habilidades": [
-    { "grupo": "IA y Machine Learning", "items": ["LLMs", "RAG", "Agentes (ReAct)", "Evaluación de modelos", "scikit-learn", "Series de tiempo", "Embeddings (BGE-m3)", "CRISP-ML(Q)", "MLflow"] },
-    { "grupo": "Automatización y procesos", "items": ["n8n", "Pipelines ETL/ELT", "Scrum", "ITIL v4"] },
-    { "grupo": "Desarrollo y datos", "items": ["Python", "Java / Spring Boot", "TypeScript", "React / Next.js", "APIs REST", "PostgreSQL", "SQL", "pgvector"] },
-    { "grupo": "Cloud y DevOps", "items": ["GCP (Cloud Run)", "Terraform (IaC)", "Docker", "CI/CD (GitHub Actions)", "Linux", "Observabilidad (Grafana/Prometheus)"] }
+    { "grupo": "Desarrollo y datos", "items": ["Java / Spring Boot", "SQL", "PostgreSQL", "Python (pandas, pytest)", "JavaScript / TypeScript", "HTML / CSS", "React / Next.js", "APIs REST"] },
+    { "grupo": "Automatización", "items": ["Power Apps (Power Fx)", "Power Automate", "SharePoint", "n8n", "ETL/ELT", "Scrum (Jira)", "ITIL v4"] },
+    { "grupo": "Cloud y DevOps", "items": ["GCP (Cloud Run)", "Terraform (IaC)", "Docker", "CI/CD (GitHub Actions)", "Linux", "Grafana / Prometheus"] },
+    { "grupo": "IA y ML", "items": ["LLMs", "RAG (pgvector)", "Agentes (ReAct)", "scikit-learn", "Series de tiempo", "CRISP-ML(Q)", "MLflow"] }
   ],
   "certificaciones": [
     "Fundamentos de Nube — AWS, GCP y Azure (Cloud Fundamentals) · Universidad Icesi · 2025-1",
-    "Scrum Foundation Professional Certificate (SFPC) · Universidad Icesi · 2025-2",
-    "ITIL v4 Foundation · Universidad Icesi · 2025-2"
+    "Scrum Foundation Professional Certificate (SFPC) e ITIL v4 Foundation · Universidad Icesi · 2025-2"
   ],
   "idiomas": "Español (nativo) · Inglés (B1)",
   "otros": "Monitor Académico CAMBAS — Universidad Icesi (jul 2023 – nov 2025): tutorías de matemáticas, cálculo y estadística."
