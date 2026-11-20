@@ -10,8 +10,8 @@
       "bullets": [
         "Diseñé y desarrollé «Introspección Vocacional», una aplicación en Power Apps (21 pantallas, 6 roles) que centraliza agendamiento, asistencia, valoraciones, alertas y consejería, a partir de los requerimientos de la Oficina.",
         "Modelé los datos en listas de SharePoint y automaticé la operación con 12 flujos de Power Automate: carga de los extractos de Banner, avisos de alertas y remisiones, correos a estudiantes y bases de seguimiento en Excel.",
-        "Programé en Python (pandas, pandera) la preparación y validación de los datos que alimentan la app, con 1.487 pruebas automatizadas (pytest), linter y tipado (ruff, mypy) y un cálculo independiente que verifica sus métricas.",
-        "Entregué la solución a SYRI con su documentación general y técnica (operación, mantenimiento y reconstrucción), el comprobador de Power Apps sin alertas y acceso por rol conforme a la Ley 1581 de 2012.",
+        "Programé en Python (pandas, pandera) la preparación y validación de los datos de la app y un cálculo independiente que verifica sus métricas; el código de la práctica suma 1.487 pruebas (pytest), con ruff y mypy.",
+        "Entregué la solución a SYRI con su documentación general y técnica (operación, mantenimiento y reconstrucción), el comprobador de Power Apps sin alertas y acceso por rol según los principios de la Ley 1581 de 2012.",
         "En SARE, el sistema de automatización y reportes del área (FastAPI y ETL en Python), porté el pipeline de Introspección y monté su integración continua (GitHub Actions); entró a la rama principal por pull request tras revisión de código.",
         "Automaticé el corte de notas parciales para la Decanatura (avance de la evaluación por facultad), con un Excel que respalda cada cifra y las presentaciones para cada facultad. Organicé el plan del equipo en Jira (Scrum)."
       ]
