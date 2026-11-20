@@ -1,6 +1,6 @@
 {
   "titular_profesional": "Ingeniero Telemático (en proceso de grado) · Desarrollo de software · Datos y automatización de procesos",
-  "perfil": "Ingeniero telemático (telecomunicaciones e informática): conecto tecnologías de distinta naturaleza en sistemas que funcionan de extremo a extremo y resuelven un problema de negocio. En la Universidad Icesi diseñé, desarrollé y entregué a SYRI la aplicación con la que el Área de Ecosistema de Acompañamiento gestiona la introspección vocacional (Power Apps, SharePoint, Power Automate y Python). Antes dirigí el desarrollo técnico de una plataforma legal-tech en producción, con backend en Java 21 / Spring Boot, PostgreSQL y GCP. Curso la Maestría en IA Aplicada (Icesi) y mi grado de Ingeniería Telemática es en febrero de 2027.",
+  "perfil": "Ingeniero telemático (telecomunicaciones e informática): conecto tecnologías de distinta naturaleza en sistemas que funcionan de extremo a extremo y resuelven un problema de negocio. En la Universidad Icesi diseñé, desarrollé y entregué a SYRI la aplicación con la que el Área de Ecosistema de Acompañamiento gestiona la introspección vocacional (Power Apps, SharePoint, Power Automate y Python). Antes dirigí el desarrollo técnico de una plataforma legal-tech en producción, con backend en Java 21 / Spring Boot, PostgreSQL y GCP. Cursé un semestre de la Maestría en IA Aplicada (Icesi); mi grado de Ingeniería Telemática es en febrero de 2027.",
   "experiencia": [
     {
       "rol": "Practicante profesional",
@@ -45,8 +45,8 @@
     {
       "programa": "Maestría en Inteligencia Artificial Aplicada",
       "institucion": "Universidad Icesi",
-      "fechas": "Ago 2025 – presente (en curso)",
-      "detalle": "Aprendizaje automático (regresión, clasificación, series de tiempo), análisis y extracción de datos (SQL, ETL/ELT)."
+      "fechas": "2026-1 (un semestre cursado)",
+      "detalle": "Aprendizaje automático (regresión, clasificación, series de tiempo), CRISP-ML(Q), análisis y extracción de datos (SQL, ETL/ELT). Proyecto I (harness/orus) sustentado en junio de 2026."
     },
     {
       "programa": "Ingeniería Telemática",
@@ -57,9 +57,9 @@
   ],
   "habilidades": [
     { "grupo": "Desarrollo y datos", "items": ["Java / Spring Boot", "SQL", "PostgreSQL", "Python (pandas, pytest)", "JavaScript / TypeScript", "HTML / CSS", "React / Next.js", "APIs REST"] },
-    { "grupo": "Automatización", "items": ["Power Apps (Power Fx)", "Power Automate", "SharePoint", "n8n", "ETL/ELT", "Scrum (Jira)", "ITIL v4"] },
-    { "grupo": "Cloud y DevOps", "items": ["GCP (Cloud Run)", "Terraform (IaC)", "Docker", "CI/CD (GitHub Actions)", "Linux", "Grafana / Prometheus"] },
-    { "grupo": "IA y ML", "items": ["LLMs", "RAG (pgvector)", "Agentes (ReAct)", "scikit-learn", "Series de tiempo", "CRISP-ML(Q)", "MLflow"] }
+    { "grupo": "Automatización y procesos", "items": ["Power Apps (Power Fx)", "Power Automate", "SharePoint", "n8n", "Pipelines ETL/ELT", "Scrum (Jira)", "ITIL v4"] },
+    { "grupo": "Cloud y DevOps", "items": ["GCP (Cloud Run)", "Terraform (IaC)", "Docker", "CI/CD (GitHub Actions)", "Linux", "Observabilidad (Grafana, Prometheus)"] },
+    { "grupo": "IA y Machine Learning", "items": ["LLMs", "RAG (pgvector)", "Agentes (ReAct)", "Evaluación de modelos", "scikit-learn", "Series de tiempo", "Embeddings (BGE-m3)", "CRISP-ML(Q)", "MLflow"] }
   ],
   "certificaciones": [
     "Fundamentos de Nube — AWS, GCP y Azure (Cloud Fundamentals) · Universidad Icesi · 2025-1",
