@@ -1,7 +1,7 @@
 const FAQS = [
   { q: "¿Estás disponible?", a: "Sí; busco roles de IA aplicada / ingeniería de IA-ML e integración de sistemas." },
   { q: "¿Qué roles buscas?", a: "IA aplicada, ingeniería de IA/ML e integración de extremo a extremo; en Cali o remoto." },
-  { q: "¿Grado y maestría?", a: "Ingeniería Telemática en proceso de grado; Maestría en IA Aplicada en curso." },
+  { q: "¿Grado y maestría?", a: "Ingeniería Telemática en proceso de grado (febrero de 2027); cursé un semestre de la Maestría en IA Aplicada." },
   { q: "¿Modalidad?", a: "Cali presencial, remoto o híbrido." },
 ];
 

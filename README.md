@@ -4,7 +4,7 @@
 
 Telemática es telecomunicaciones más informática, y describe bien lo que hago: conecto tecnologías de distinta naturaleza —servicios, datos y modelos— en sistemas que funcionan de extremo a extremo y resuelven un problema de negocio. La IA es una de las piezas que integro, no la etiqueta: la trato con la misma disciplina de ingeniería que cualquier otro componente.
 
-Vengo de Ingeniería Telemática (Universidad Icesi, grado en trámite) y curso ahí mismo la Maestría en IA Aplicada.
+Vengo de Ingeniería Telemática (Universidad Icesi, grado en trámite) y cursé ahí mismo un semestre de la Maestría en IA Aplicada.
 
 ## El oficio, comprobado dos veces
 
