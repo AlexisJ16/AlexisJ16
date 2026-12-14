@@ -1,6 +1,6 @@
 {
   "titular_profesional": "Ingeniero Telemático (en proceso de grado) · Desarrollo de software · Datos y automatización de procesos",
-  "perfil": "Ingeniero telemático (telecomunicaciones e informática): conecto tecnologías de distinta naturaleza en sistemas que funcionan de extremo a extremo y resuelven un problema de negocio. En la Universidad Icesi diseñé, desarrollé y entregué a SYRI la aplicación con la que el Área de Ecosistema de Acompañamiento gestiona la introspección vocacional (Power Apps, SharePoint, Power Automate y Python). Antes dirigí el desarrollo técnico de una plataforma legal-tech en producción, con backend en Java 21 / Spring Boot, PostgreSQL y GCP. Cursé un semestre de la Maestría en IA Aplicada (Icesi); mi grado de Ingeniería Telemática es en febrero de 2027.",
+  "perfil": "Ingeniero telemático (telecomunicaciones e informática): conecto tecnologías de distinta naturaleza en sistemas que funcionan de extremo a extremo y resuelven un problema de negocio. En mi práctica en la Universidad Icesi entregué a SYRI la aplicación de introspección vocacional del Área de Ecosistema de Acompañamiento y construí el modelo que predice el riesgo de prueba académica. Antes dirigí el desarrollo técnico de una plataforma legal-tech en producción. Cursé un semestre de la Maestría en IA Aplicada (Icesi); mi grado de Ingeniería Telemática es en febrero de 2027.",
   "experiencia": [
     {
       "rol": "Practicante profesional",
@@ -8,12 +8,9 @@
       "contexto": "Decanatura de Innovación Educativa y Fortalecimiento del PEI · Área de Ecosistema de Acompañamiento.",
       "fechas": "Ago 2026 – Ene 2027 (en curso)",
       "bullets": [
-        "Diseñé y desarrollé «Introspección Vocacional», una aplicación en Power Apps (21 pantallas, 6 roles) que centraliza agendamiento, asistencia, valoraciones, alertas y consejería, a partir de los requerimientos de la Oficina.",
-        "Modelé los datos en listas de SharePoint y automaticé la operación con 12 flujos de Power Automate: carga de los extractos de Banner, avisos de alertas y remisiones, correos a estudiantes y bases de seguimiento en Excel.",
-        "Programé en Python (pandas, pandera) la preparación y validación de los datos de la app y un cálculo independiente que verifica sus métricas; el código de la práctica suma 1.487 pruebas (pytest), con ruff y mypy.",
-        "Entregué la solución a SYRI con su documentación general y técnica (operación, mantenimiento y reconstrucción), el comprobador de Power Apps sin alertas y acceso por rol según los principios de la Ley 1581 de 2012.",
+        "A cargo de dos proyectos del área, de los requerimientos a la entrega (ver Proyectos). El código de la práctica suma más de 1.800 pruebas automáticas (pytest), con ruff y mypy.",
         "En SARE, el sistema de automatización y reportes del área (FastAPI y ETL en Python), porté el pipeline de Introspección y monté su integración continua (GitHub Actions); entró a la rama principal por pull request tras revisión de código.",
-        "Automaticé el corte de notas parciales para la Decanatura (avance de la evaluación por facultad), con un Excel que respalda cada cifra y las presentaciones para cada facultad. Organicé el plan del equipo en Jira (Scrum)."
+        "Automaticé el corte de notas parciales para la Decanatura y organicé el plan del equipo en Jira (Scrum)."
       ]
     },
     {
@@ -24,20 +21,37 @@
       "bullets": [
         "Implementé el asistente de IA «Moni»: un RAG con Google Gemini 2.5 Flash que busca en PostgreSQL con pgvector (HNSW, similitud coseno), dentro del flujo de captación y enrutamiento de leads.",
         "Construí el n8n-integration-service, que conecta la plataforma con n8n por webhooks y eventos de negocio; 39 pruebas.",
-        "Diseñé el backend: 7 microservicios (6 en Spring Boot/Java 21 y 1 en FastAPI/Python 3.12) tras un API gateway con OAuth2/JWT y migraciones Flyway; cerca de 228 pruebas (JUnit 5, Testcontainers, pytest).",
-        "Frontend en Next.js 16 con TypeScript strict y shadcn/ui; 270 pruebas unitarias (Vitest) y 75 E2E (Playwright). Datos en PostgreSQL 16 (Neon).",
+        "Diseñé el backend: 7 microservicios (6 en Spring Boot/Java 21 y 1 en FastAPI/Python 3.12) tras un API gateway con OAuth2/JWT, sobre PostgreSQL 16 (Neon) con migraciones Flyway; cerca de 228 pruebas (JUnit 5, Testcontainers, pytest).",
+        "Frontend en Next.js 16 con TypeScript strict y shadcn/ui; 270 pruebas unitarias (Vitest) y 75 E2E (Playwright).",
         "Levanté la infraestructura en GCP Cloud Run con Terraform (state en GCS, Secret Manager, IAM) y el frontend en Vercel; CI/CD en GitHub Actions con despliegue controlado y observabilidad con el stack LGTM."
       ]
     }
   ],
   "proyectos": [
     {
+      "nombre": "Introspección Vocacional — aplicación en Power Apps",
+      "contexto": "Práctica profesional, Universidad Icesi · Power Apps, SharePoint, Power Automate y Python · entregada a SYRI en noviembre de 2026.",
+      "fechas": "Ago – Nov 2026",
+      "bullets": [
+        "Aplicación de 21 pantallas y 6 roles que centraliza agendamiento, asistencia, valoraciones, alertas y consejería, a partir de los requerimientos de la Oficina; datos en listas de SharePoint y 12 flujos de Power Automate (cargas, avisos y correos).",
+        "Python (pandas, pandera) para preparar y validar los datos y verificar las métricas de la app con un cálculo independiente. Entregada con documentación general y técnica y acceso por rol según los principios de la Ley 1581 de 2012."
+      ]
+    },
+    {
+      "nombre": "Predicción del riesgo de prueba académica al inicio del semestre — modelo de priorización",
+      "contexto": "Práctica profesional, Universidad Icesi · Python 3.13, scikit-learn y MLflow · 322 pruebas, integración continua en Ubuntu y Windows.",
+      "fechas": "Nov 2026 – presente",
+      "bullets": [
+        "Estima el riesgo de cada estudiante para que el Área priorice su acompañamiento: regresión logística con red elástica y splines, elegida entre cinco modelos por ser la más fácil de explicar; área bajo la curva ROC media de 0,93 en nueve semestres, cada uno predicho solo con los anteriores.",
+        "Plan de análisis registrado antes de construir y predicciones del semestre en curso selladas (SHA-256) antes de conocer las notas; cadena reproducible con un comando, con registro en MLflow y manual para ejecutarla en Windows."
+      ]
+    },
+    {
       "nombre": "harness + orus — infraestructura para agentes de IA",
       "contexto": "Proyecto personal y Proyecto I de la Maestría (sustentado en jun 2026) · Python 3.12 · 546 pruebas, cobertura > 95 %.",
       "fechas": "2026 – presente",
       "bullets": [
-        "harness: kit de primitivas para construir agentes, con Clean Architecture en 4 capas (dependencias verificadas por AST), patrón de tres agentes (orquestador → generador → evaluador) y failover entre 7 proveedores de LLM, uno distinto por rol.",
-        "orus: agente de desarrollo sobre el harness, con loop ReAct propio (sin LangChain) y memoria entre sesiones; su evaluación es offline y reproducible (CRISP-ML(Q), Langfuse v3 y MLflow): el mismo dataset da resultados idénticos."
+        "harness: kit para construir agentes, con Clean Architecture en 4 capas, patrón de tres agentes (orquestador → generador → evaluador) y failover entre 7 proveedores de LLM. orus: agente de desarrollo con loop ReAct propio (sin LangChain), memoria entre sesiones y evaluación offline y reproducible (CRISP-ML(Q), Langfuse, MLflow)."
       ]
     }
   ],
@@ -46,20 +60,20 @@
       "programa": "Maestría en Inteligencia Artificial Aplicada",
       "institucion": "Universidad Icesi",
       "fechas": "2026-1 (un semestre cursado)",
-      "detalle": "Aprendizaje automático (regresión, clasificación, series de tiempo), CRISP-ML(Q), análisis y extracción de datos (SQL, ETL/ELT). Proyecto I (harness/orus) sustentado en junio de 2026."
+      "detalle": "Aprendizaje automático, series de tiempo y datos (SQL, ETL/ELT). Proyecto I (harness/orus), sustentado en junio de 2026."
     },
     {
       "programa": "Ingeniería Telemática",
       "institucion": "Universidad Icesi",
       "fechas": "2022 – 2026 (grado: feb 2027)",
-      "detalle": "Promedio 4.3/5.0 · Listado de Honor de 3er a 5to Semestre."
+      "detalle": "Promedio 4.2/5.0 · Listado de Honor de 3er a 5to Semestre."
     }
   ],
   "habilidades": [
     { "grupo": "Desarrollo y datos", "items": ["Java / Spring Boot", "SQL", "PostgreSQL", "Python (pandas, pytest)", "JavaScript / TypeScript", "HTML / CSS", "React / Next.js", "APIs REST"] },
-    { "grupo": "Automatización y procesos", "items": ["Power Apps (Power Fx)", "Power Automate", "SharePoint", "n8n", "Pipelines ETL/ELT", "Scrum (Jira)", "ITIL v4"] },
-    { "grupo": "Cloud y DevOps", "items": ["GCP (Cloud Run)", "Terraform (IaC)", "Docker", "CI/CD (GitHub Actions)", "Linux", "Observabilidad (Grafana, Prometheus)"] },
-    { "grupo": "IA y Machine Learning", "items": ["LLMs", "RAG (pgvector)", "Agentes (ReAct)", "Evaluación de modelos", "scikit-learn", "Series de tiempo", "Embeddings (BGE-m3)", "CRISP-ML(Q)", "MLflow"] }
+    { "grupo": "Automatización y procesos", "items": ["Power Apps (Power Fx)", "Power Automate", "SharePoint", "n8n", "ETL/ELT", "Scrum (Jira)"] },
+    { "grupo": "Cloud y DevOps", "items": ["GCP (Cloud Run)", "Terraform", "Docker", "CI/CD (GitHub Actions)", "Linux", "Grafana / Prometheus"] },
+    { "grupo": "IA y Machine Learning", "items": ["LLMs", "RAG (pgvector)", "Agentes (ReAct)", "scikit-learn", "Series de tiempo", "MLflow"] }
   ],
   "certificaciones": [
     "Fundamentos de Nube — AWS, GCP y Azure (Cloud Fundamentals) · Universidad Icesi · 2025-1",
